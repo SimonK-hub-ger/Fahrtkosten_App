@@ -24,7 +24,7 @@ verbrauch = st.slider(
     min_value=6.0,
     max_value=6.5,
     step=0.1,
-    value=6.0
+    value=6.3
 )
 
 # 4️⃣ Fahrtart
@@ -221,4 +221,5 @@ if person == "Gianluca":
 if person == "Simon":
     st.header(f"Kosten Simon: {Kosten_Simon_insgesamt:.2f} €")
     st.write(f"Kosten Saskia: {Kosten_Saskia_insgesamt:.2f} €")
+
     st.write(f"Kosten Gianluca: {Kosten_Gianluca_insgesamt:.2f} €")
